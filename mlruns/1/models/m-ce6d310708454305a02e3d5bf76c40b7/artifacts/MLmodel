@@ -1,0 +1,22 @@
+artifact_path: /home/mle-user/mle-uplift-final-project-2025/mlruns/1/models/m-ce6d310708454305a02e3d5bf76c40b7/artifacts
+flavors:
+  catboost:
+    catboost_version: 1.2.10
+    code: null
+    data: model.cb
+    model_type: CatBoostClassifier
+    save_format: cbm
+  python_function:
+    data: model.cb
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.catboost
+    python_version: 3.10.12
+mlflow_version: 3.18.2
+model_id: m-ce6d310708454305a02e3d5bf76c40b7
+model_size_bytes: 1249688
+model_uuid: m-ce6d310708454305a02e3d5bf76c40b7
+prompts: null
+run_id: 2600b17e9dd44febb507867e5026fbac
+utc_time_created: '2026-12-17 10:04:01.152802'
